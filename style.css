@@ -1,0 +1,158 @@
+/* *{
+    margin: 0px;
+    padding: 0px;
+}
+h1{
+    text-align: center;
+}
+
+#container{
+    border: 1px solid black;
+    display: flex;
+    padding: 5px;
+    gap: 10px;
+    height: 80vh;
+    width: 90vw;
+    margin-left: 60px;
+    margin-top: 10PX;
+}
+
+.divleft{
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 5px;
+    border: 1px solid black;
+    width: 30%;
+    height: 200px;
+    padding: 5px;
+    margin-left: 10px;
+}
+
+.divright{
+    border: 1px solid black;
+    padding: 5px;
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 70%;
+}
+
+.res{
+    border: 1px solid black;
+    padding: 5px;
+    height: max-content;
+    margin-bottom: 5px;
+} */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 20px;
+    color: #333;
+}
+
+/* Main container */
+#container {
+    border-radius: 10px;
+    display: flex;
+    padding: 15px;
+    gap: 20px;
+    height: 80vh;
+    width: 90vw;
+    margin: 20px auto;
+    background-color: #ffffff;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Left card */
+.divleft {
+    margin-top: 150px;
+    display: grid;
+    gap: 10px;
+    border-radius: 8px;
+    width: 30%;
+    height: fit-content;
+    padding: 15px;
+    background-color: #f9fafb;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Inputs */
+.title,
+.des {
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.title:focus,
+.des:focus {
+    border-color: #007bff;
+}
+
+/* Add button */
+.buttonleft {
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.buttonleft:hover {
+    background-color: #0056b3;
+}
+
+/* Right card */
+.divright {
+    border-radius: 8px;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    width: 70%;
+    background-color: #f9fafb;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    overflow-y: auto;
+}
+
+/* Task card */
+.res {
+    border-radius: 6px;
+    padding: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+/* Remove button */
+.buttonright {
+    align-self: flex-end;
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    background-color: #dc3545;
+    color: white;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.buttonright:hover {
+    background-color: #b02a37;
+}
